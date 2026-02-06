@@ -1,0 +1,359 @@
+{
+  "faculty": [
+    {
+      "name": "Serge Belongie",
+      "photo": "serge.jpg",
+      "role": "Professor",
+      "email": "s.belongie@di.ku.dk",
+      "website": "https://sergebelongie.github.io"
+    }
+  ],
+  "postdocs": [
+    {
+      "name": "Ioannis Siglidis",
+      "photo": "yannis.jpg",
+      "website": "https://ysig.github.io/"
+    },
+    {
+      "name": "Nico Lang",
+      "photo": "nico.jpg",
+      "website": "https://langnico.github.io/"
+    },
+    {
+      "name": "Stella Frank",
+      "photo": "stella.jpg",
+      "website": "https://scfrank.github.io/"
+    },
+    {
+      "name": "Dan Wang",
+      "photo": "dan.jpg",
+      "website": "https://danalaina.github.io/"
+    },
+    {
+      "name": "Maria Antoniak",
+      "photo": "maria.jpg",
+      "website": "https://maria-antoniak.github.io/"
+    }
+  ],
+  "phd_students": [
+    {
+      "name": "V\u00e9steinn Sn\u00e6bjarnarson",
+      "photo": "vesteinn.jpg",
+      "website": "https://vesteinn.is/"
+    },
+    {
+      "name": "Peter Ebert Christensen",
+      "photo": "peter.jpg",
+      "website": "https://captaine.github.io/"
+    },
+    {
+      "name": "Sebastian Loeschcke",
+      "photo": "sebastian.jpg",
+      "website": "https://sebulo.github.io/"
+    },
+    {
+      "name": "Srishti Yadav",
+      "photo": "srishti.jpg",
+      "website": "https://srishti.dev/"
+    },
+    {
+      "name": "Zhaochong An",
+      "photo": "zhaochong.jpg",
+      "website": "https://zhaochongan.github.io/"
+    },
+    {
+      "name": "Jiaang Li",
+      "photo": "jiaang.jpg",
+      "website": "https://jiaangli.github.io/"
+    },
+    {
+      "name": "Marco Schouten",
+      "photo": "marco.jpg",
+      "website": "https://marcoschouten.github.io/"
+    },
+    {
+      "name": "Noah Rothenberger",
+      "photo": "noah.jpg",
+      "website": "https://noahzegna.github.io/"
+    }
+  ],
+  "research_assistants": [
+    {
+      "name": "Xi Liu",
+      "photo": "xi.jpg",
+      "website": "https://xiliu8006.github.io/"
+    },
+    {
+      "name": "Kristian Quirin Hansen",
+      "photo": "kristian.jpg",
+      "website": "https://github.com/kristianQh"
+    }
+  ],
+  "visiting_researchers": [
+    {
+      "name": "Frederik Warburg",
+      "photo": "frwa.jpg",
+      "website": "https://frederikwarburg.github.io"
+    },
+    {
+      "name": "Lucas S\u00f8rensen",
+      "photo": "lucas.jpg",
+      "website": "https://github.com/lucasalexsorensen"
+    },
+    {
+      "name": "Thoranna Bender",
+      "photo": "thoranna.jpg",
+      "website": "https://www.thoranna.net/"
+    },
+    {
+      "name": "Zihang Lai",
+      "photo": "zihang.jpg",
+      "website": "https://zlai0.github.io/"
+    },
+    {
+      "name": "Vishal Nedungadi",
+      "photo": "vishal.jpg",
+      "website": "https://vishalned.github.io/"
+    },
+    {
+      "name": "Avirath Sundaresan",
+      "photo": "avi.jpg",
+      "website": "https://avi-sundaresan.github.io/"
+    },
+    {
+      "name": "Jona Ruthardt",
+      "photo": "jona-ruthardt.jpg",
+      "website": "https://jonaruthardt.github.io/"
+    },
+    {
+      "name": "O. Leon Barbed",
+      "photo": "leon.jpg",
+      "website": "https://sites.google.com/unizar.es/leon-barbed/inicio"
+    },
+    {
+      "name": "Lucia Gordon",
+      "photo": "lucia.jpg",
+      "website": "https://lgordon99.github.io"
+    },
+    {
+      "name": "Will Huey",
+      "photo": "will.jpg",
+      "website": "https://www.willhuey.com/"
+    },
+    {
+      "name": "Silpa Vadakkeeveetil Sreelatha",
+      "photo": "silpa.jpg",
+      "website": "https://silpavs.github.io/"
+    },
+    {
+      "name": "Sander Riis\u00f8en Jyhne",
+      "photo": "sjyhne.jpg",
+      "website": "https://sjyhne.github.io/"
+    },
+    {
+      "name": "Mateusz Pach",
+      "photo": "mateusz.jpg",
+      "website": "https://www.eml-munich.de/people/mateusz-pach"
+    }
+  ],
+  "master_students": [
+    {
+      "name": "Dongyu Gao",
+      "photo": "dongyu.jpg",
+      "website": "https://dyan-dy.github.io/"
+    },
+    {
+      "name": "Weronika Mlotkowska",
+      "photo": "weronika_mlotkowska.jpg",
+      "website": "https://weronika-mlotkowska.github.io/"
+    }
+  ],
+  "alumni": {
+    "diku_so3": [
+      {
+        "name": "Sagie Benaim",
+        "year": 2023,
+        "next": "Hebrew University Jerusalem",
+        "website": "https://sagiebenaim.github.io"
+      }
+    ],
+    "cornell_se3": [
+      {
+        "name": "Menglin Jia",
+        "year": 2023,
+        "next": "Meta",
+        "website": "https://kmnp.github.io"
+      },
+      {
+        "name": "Guandao Yang",
+        "year": 2023,
+        "next": "Stanford University",
+        "website": "https://www.guandaoyang.com"
+      },
+      {
+        "name": "Rui Qian",
+        "year": 2023,
+        "next": "Google",
+        "website": "https://rui1996.github.io/"
+      },
+      {
+        "name": "Zekun Hao",
+        "year": 2023,
+        "next": "NVIDIA",
+        "website": "https://www.cs.cornell.edu/~zekun/"
+      },
+      {
+        "name": "Kevin Musgrave",
+        "year": 2023,
+        "next": "Fujitsu Research",
+        "website": "https://kevinmusgrave.com/"
+      },
+      {
+        "name": "Ryan Benmalek",
+        "year": 2023,
+        "next": "Daimon Labs",
+        "website": "https://ryanai3.github.io/"
+      },
+      {
+        "name": "Boyi Li",
+        "year": 2022,
+        "next": "NVIDIA & UC Berkeley",
+        "website": "https://sites.google.com/site/boyilics/home"
+      },
+      {
+        "name": "Omid Poursaeed",
+        "year": 2020,
+        "next": "Facebook AI",
+        "website": "https://omidpoursaeed.github.io"
+      },
+      {
+        "name": "Xun Huang",
+        "year": 2020,
+        "next": "NVIDIA",
+        "website": "https://www.cs.cornell.edu/~xhuang"
+      },
+      {
+        "name": "Yin Cui",
+        "year": 2019,
+        "next": "Google Research",
+        "website": "https://ycui.me/"
+      },
+      {
+        "name": "Kimberly Wilber",
+        "year": 2018,
+        "next": "Google Research",
+        "website": "https://www.notion.so/kjw/Kimberly-Wilber-42d24a4e3c914095934c5f5358ea9f67"
+      },
+      {
+        "name": "Andreas Veit",
+        "year": 2018,
+        "next": "Google Research",
+        "website": "https://www.andreasveit.eu"
+      },
+      {
+        "name": "Mohammad Moghimi",
+        "year": 2017,
+        "next": "Google Research",
+        "website": "https://www.linkedin.com/in/mohammadmoghimi"
+      },
+      {
+        "name": "Hani Altwaijry",
+        "year": 2017,
+        "next": "Apple",
+        "website": "https://vision.cornell.edu/se3/people/hani-altwaijry"
+      },
+      {
+        "name": "Tsung-Yi Lin",
+        "year": 2017,
+        "next": "Google Brain",
+        "website": "https://tsungyilin.info"
+      }
+    ],
+    "ucsd_so3": [
+      {
+        "name": "Eric Christiansen",
+        "year": 2018,
+        "next": "Google",
+        "website": "https://research.google/people/EricChristiansen"
+      },
+      {
+        "name": "Subarna Tripathi",
+        "year": 2018,
+        "next": "Intel AI",
+        "website": "https://subarnatripathi.github.io"
+      },
+      {
+        "name": "Catherine Wah",
+        "year": 2014,
+        "next": "Google",
+        "website": "http://www.catherinewah.com/"
+      },
+      {
+        "name": "Kai Wang",
+        "year": 2013,
+        "next": "Zoox",
+        "website": "https://www.linkedin.com/in/shiaokai"
+      },
+      {
+        "name": "Boris Babenko",
+        "year": 2012,
+        "next": "Google",
+        "website": "https://bbabenko.github.io"
+      },
+      {
+        "name": "Steve Branson",
+        "year": 2012,
+        "next": "Facebook",
+        "website": "http://www.vision.caltech.edu/sbranson"
+      },
+      {
+        "name": "Carolina Galleguillos",
+        "year": 2011,
+        "next": "Google",
+        "website": "https://www.linkedin.com/in/carolinagalleguillos"
+      },
+      {
+        "name": "Vincent Rabaud",
+        "year": 2009,
+        "next": "Google",
+        "website": "https://fr.linkedin.com/in/vincent-rabaud-3b592268"
+      },
+      {
+        "name": "Andrew Rabinovich",
+        "year": 2008,
+        "next": "Headroom, Inc.",
+        "website": "https://www.linkedin.com/in/andrew-rabinovich-28556014"
+      },
+      {
+        "name": "Kristin Branson",
+        "year": 2007,
+        "next": "Janelia Labs",
+        "website": "https://www.janelia.org/people/kristin-branson"
+      },
+      {
+        "name": "Piotr Doll\u00e1r",
+        "year": 2007,
+        "next": "Facebook AI Research",
+        "website": "https://pdollar.github.io"
+      },
+      {
+        "name": "Ben Ochoa",
+        "year": 2007,
+        "next": "KBR",
+        "website": "https://cseweb.ucsd.edu/~bochoa"
+      },
+      {
+        "name": "Sameer Agarwal",
+        "year": 2006,
+        "next": "Google",
+        "website": "https://research.google/people/author39771"
+      },
+      {
+        "name": "Josh Wills",
+        "year": 2006,
+        "next": "Google",
+        "website": "https://www.linkedin.com/in/josh-wills-1a806030"
+      }
+    ]
+  }
+}

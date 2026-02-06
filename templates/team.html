@@ -1,0 +1,187 @@
+{% extends "base.html" %}
+{% block title %}Team — Belongie Lab{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <p class="page-header__eyebrow fade-up">Our People</p>
+        <h1 class="page-header__title fade-up" style="animation-delay:0.08s">Team</h1>
+        <p class="page-header__desc fade-up" style="animation-delay:0.16s">
+            Researchers across computer vision, machine learning, and natural language processing.
+        </p>
+    </div>
+</section>
+
+<!-- Faculty -->
+<section class="team-section">
+    <div class="container">
+        <h2 class="team-section__heading fade-up">Faculty</h2>
+        <div class="team-grid team-grid--faculty">
+            {% for m in members.faculty %}
+            <div class="member-card member-card--faculty fade-up" style="animation-delay: {{ loop.index0 * 0.08 }}s">
+                <div class="member-card__photo">
+                    <img src="{{ base }}/static/images/team/{{ m.photo }}" alt="{{ m.name }}" loading="lazy">
+                </div>
+                <div class="member-card__info">
+                    <h3>{{ m.name }}</h3>
+                    <p class="member-card__role">{{ m.role }}</p>
+                    {% if m.email %}<p class="member-card__email">{{ m.email }}</p>{% endif %}
+                    {% if m.website %}<a href="{{ m.website }}" target="_blank" rel="noopener" class="member-card__link">Website &rarr;</a>{% endif %}
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- Postdocs -->
+<section class="team-section">
+    <div class="container">
+        <h2 class="team-section__heading fade-up">Postdoctoral Researchers</h2>
+        <div class="team-grid">
+            {% for m in members.postdocs %}
+            <div class="member-card fade-up" style="animation-delay: {{ loop.index0 * 0.06 }}s">
+                <div class="member-card__photo">
+                    <img src="{{ base }}/static/images/team/{{ m.photo }}" alt="{{ m.name }}" loading="lazy">
+                </div>
+                <div class="member-card__info">
+                    <h3>{{ m.name }}</h3>
+                    {% if m.website %}<a href="{{ m.website }}" target="_blank" rel="noopener" class="member-card__link">Website &rarr;</a>{% endif %}
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- PhD Students -->
+<section class="team-section">
+    <div class="container">
+        <h2 class="team-section__heading fade-up">PhD Students</h2>
+        <div class="team-grid">
+            {% for m in members.phd_students %}
+            <div class="member-card fade-up" style="animation-delay: {{ loop.index0 * 0.06 }}s">
+                <div class="member-card__photo">
+                    <img src="{{ base }}/static/images/team/{{ m.photo }}" alt="{{ m.name }}" loading="lazy">
+                </div>
+                <div class="member-card__info">
+                    <h3>{{ m.name }}</h3>
+                    {% if m.website %}<a href="{{ m.website }}" target="_blank" rel="noopener" class="member-card__link">Website &rarr;</a>{% endif %}
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- Research Assistants -->
+{% if members.research_assistants %}
+<section class="team-section">
+    <div class="container">
+        <h2 class="team-section__heading fade-up">Research Assistants</h2>
+        <div class="team-grid">
+            {% for m in members.research_assistants %}
+            <div class="member-card fade-up" style="animation-delay: {{ loop.index0 * 0.06 }}s">
+                <div class="member-card__photo">
+                    <img src="{{ base }}/static/images/team/{{ m.photo }}" alt="{{ m.name }}" loading="lazy">
+                </div>
+                <div class="member-card__info">
+                    <h3>{{ m.name }}</h3>
+                    {% if m.website %}<a href="{{ m.website }}" target="_blank" rel="noopener" class="member-card__link">Website &rarr;</a>{% endif %}
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endif %}
+
+<!-- Visiting Researchers -->
+{% if members.visiting_researchers %}
+<section class="team-section">
+    <div class="container">
+        <h2 class="team-section__heading fade-up">Visiting Researchers</h2>
+        <div class="team-grid">
+            {% for m in members.visiting_researchers %}
+            <div class="member-card fade-up" style="animation-delay: {{ loop.index0 * 0.06 }}s">
+                <div class="member-card__photo">
+                    <img src="{{ base }}/static/images/team/{{ m.photo }}" alt="{{ m.name }}" loading="lazy">
+                </div>
+                <div class="member-card__info">
+                    <h3>{{ m.name }}</h3>
+                    {% if m.website %}<a href="{{ m.website }}" target="_blank" rel="noopener" class="member-card__link">Website &rarr;</a>{% endif %}
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endif %}
+
+<!-- Master Students -->
+{% if members.master_students %}
+<section class="team-section">
+    <div class="container">
+        <h2 class="team-section__heading fade-up">Master Students</h2>
+        <div class="team-grid">
+            {% for m in members.master_students %}
+            <div class="member-card fade-up" style="animation-delay: {{ loop.index0 * 0.06 }}s">
+                <div class="member-card__photo">
+                    <img src="{{ base }}/static/images/team/{{ m.photo }}" alt="{{ m.name }}" loading="lazy">
+                </div>
+                <div class="member-card__info">
+                    <h3>{{ m.name }}</h3>
+                    {% if m.website %}<a href="{{ m.website }}" target="_blank" rel="noopener" class="member-card__link">Website &rarr;</a>{% endif %}
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endif %}
+
+<!-- Alumni -->
+<section class="team-section team-section--alumni">
+    <div class="container">
+        <h2 class="team-section__heading fade-up">Alumni</h2>
+
+        <div class="alumni-grid">
+            <div class="alumni-col fade-up">
+                <h3 class="alumni-col__title">DIKU S&Oslash;(3) &mdash; Copenhagen</h3>
+                <ul class="alumni-list">
+                    {% for a in members.alumni.diku_so3 %}
+                    <li>
+                        {% if a.website %}<a href="{{ a.website }}" target="_blank" rel="noopener">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}
+                        <span class="alumni-list__meta">{{ a.year }} &middot; {{ a.next }}</span>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+
+            <div class="alumni-col fade-up" style="animation-delay: 0.1s">
+                <h3 class="alumni-col__title">SE(3) &mdash; Cornell Tech</h3>
+                <ul class="alumni-list">
+                    {% for a in members.alumni.cornell_se3 %}
+                    <li>
+                        {% if a.website %}<a href="{{ a.website }}" target="_blank" rel="noopener">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}
+                        <span class="alumni-list__meta">{{ a.year }} &middot; {{ a.next }}</span>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+
+            <div class="alumni-col fade-up" style="animation-delay: 0.2s">
+                <h3 class="alumni-col__title">SO(3) &mdash; UCSD</h3>
+                <ul class="alumni-list">
+                    {% for a in members.alumni.ucsd_so3 %}
+                    <li>
+                        {% if a.website %}<a href="{{ a.website }}" target="_blank" rel="noopener">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}
+                        <span class="alumni-list__meta">{{ a.year }} &middot; {{ a.next }}</span>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

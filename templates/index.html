@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+{% block title %}Belongie Lab — Computer Vision & Machine Learning{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero__bg"></div>
+    <div class="container hero__inner">
+        <div class="hero__content">
+            <p class="hero__eyebrow">University of Copenhagen</p>
+            <h1 class="hero__title">Belongie<br><em>Lab</em></h1>
+            <p class="hero__subtitle">Computer Vision &amp; Machine Learning</p>
+            <p class="hero__desc">
+                We explore fine-grained analysis of multimodal data, self-supervised learning,
+                narrative modelling, 2D/3D generative models, and augmented reality.
+            </p>
+            <div class="hero__actions">
+                <a href="{{ base }}/research.html" class="btn btn--primary">Our Research</a>
+                <a href="{{ base }}/team.html" class="btn btn--outline">Meet the Team</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <div class="container">
+        <div class="about__grid">
+            <div class="about__text fade-up">
+                <h2 class="section-heading">About the Lab</h2>
+                <p>
+                    Belongie Lab is founded and led by Prof. <a href="https://scholar.google.com/citations?user=chD5XxkAAAAJ" target="_blank" rel="noopener">Serge Belongie</a>.
+                    We have members and alumni spanning three institutions:
+                    <a href="https://ucsd.edu/" target="_blank" rel="noopener">UCSD</a> (2001&ndash;2012),
+                    <a href="https://www.tech.cornell.edu/" target="_blank" rel="noopener">Cornell &amp; Cornell Tech</a> (2013&ndash;2021), and
+                    <a href="https://www.ku.dk/english/" target="_blank" rel="noopener">University of Copenhagen</a> (2021&ndash;present).
+                </p>
+                <p>
+                    Our research spans the full spectrum of visual understanding&mdash;from low-level
+                    feature detection to high-level narrative modelling&mdash;with a focus on
+                    building systems that combine human expertise with machine intelligence.
+                </p>
+            </div>
+            <div class="about__video fade-up" style="animation-delay: 0.15s">
+                <div class="about__video-wrap">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/eQLcDmfmGB0" title="What is Computer Vision?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+                </div>
+                <p class="about__video-caption">What is Computer Vision?</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="highlights">
+    <div class="container">
+        <h2 class="section-heading fade-up">Research Highlights</h2>
+        <div class="highlights__grid">
+            {% for area in research[:4] %}
+            <a href="{{ base }}/research.html" class="highlight-card fade-up" style="animation-delay: {{ loop.index0 * 0.1 }}s">
+                <div class="highlight-card__img">
+                    <img src="{{ base }}/static/images/research/{{ area.image }}" alt="{{ area.title }}" loading="lazy">
+                </div>
+                <div class="highlight-card__body">
+                    <h3>{{ area.title }}</h3>
+                    <p>{{ area.description[:120] }}...</p>
+                </div>
+            </a>
+            {% endfor %}
+        </div>
+        <div class="highlights__cta fade-up">
+            <a href="{{ base }}/research.html" class="btn btn--outline">View All Research Areas</a>
+        </div>
+    </div>
+</section>
+
+<section class="recent-pubs">
+    <div class="container">
+        <div class="recent-pubs__header fade-up">
+            <h2 class="section-heading">Recent Publications</h2>
+            <a href="{{ base }}/publications.html" class="btn btn--text">View all &rarr;</a>
+        </div>
+        {% set latest_year = pubs_by_year.keys()|list|first %}
+        {% if latest_year %}
+        <div class="recent-pubs__list">
+            {% for pub in pubs_by_year[latest_year][:6] %}
+            <article class="pub-card fade-up" style="animation-delay: {{ loop.index0 * 0.06 }}s">
+                <div class="pub-card__year">{{ pub.year }}</div>
+                <div class="pub-card__content">
+                    <h3 class="pub-card__title">
+                        {% if pub.url %}
+                        <a href="{{ pub.url }}" target="_blank" rel="noopener">{{ pub.title }}</a>
+                        {% else %}
+                        {{ pub.title }}
+                        {% endif %}
+                    </h3>
+                    <p class="pub-card__authors">{{ pub.author }}</p>
+                    <p class="pub-card__venue">{{ pub.venue }}</p>
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+</section>
+
+<section class="cta-join">
+    <div class="container">
+        <div class="cta-join__inner fade-up">
+            <h2>Interested in joining?</h2>
+            <p>We're always looking for talented researchers. Explore open positions and learn how to apply.</p>
+            <div class="cta-join__links">
+                <a href="{{ base }}/join.html" class="btn btn--primary">View Opportunities</a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,63 @@
+[
+  {
+    "title": "Narrative Modeling",
+    "image": "nitw.webp",
+    "description": "Whether through clustering or classification, machine learning provides flexible computational methods for inferring and constructing ontologies. Our group explores ontologies in the context of multimodality and fine-grained categorization. An important domain that remains largely unexplored in machine learning are narratives. We aim to build large-scale databases for narrative annotation and develop technologies that enable users to parse and annotate their political feeds in real time."
+  },
+  {
+    "title": "Embeddings & Metric Learning",
+    "image": "MetricLearning.png",
+    "description": "Understanding similarities between images is a key problem in computer vision. We work on fundamental methods to learn similarity spaces and their applications in fine-grained categorization and recommendation systems. Images are embedded in feature vector spaces where distances preserve relative dissimilarity, enabling image retrieval, classification, and visualization."
+  },
+  {
+    "title": "Privacy & Security",
+    "image": "PrivacySecurity.png",
+    "description": "Massive data collection for training deep neural networks presents serious privacy issues. We aim to better understand vulnerabilities of machine learning models and provide defense methods against adversarial attacks. Our goal is for learning algorithms to protect users' training data by guaranteeing that output models generalize away from the specifics of any individual user."
+  },
+  {
+    "title": "Visual Style",
+    "image": "VisualStyle.png",
+    "description": "Style and content are two separate factors of an image. While most previous computer vision research has focused on visual content, there is increasing interest in understanding and manipulating visual style. We focus on artistic style and clothing style\u2014two different but deeply related domains."
+  },
+  {
+    "title": "COCO",
+    "image": "COCO.jpg",
+    "description": "Common Objects in Context (COCO) is a database that enables research for object detection, instance segmentation, image captioning, and person keypoints localization. COCO has become one of the most widely used benchmarks in computer vision.",
+    "link": "https://cocodataset.org"
+  },
+  {
+    "title": "Assistive Technology",
+    "image": "AssistiveTechnology.jpg",
+    "description": "The contemporary urban environment is brimming with rich visual cues that provide valuable directional and informational content to sighted individuals. The goal of this project is to make these visual cues universally accessible in a variety of real-world domains."
+  },
+  {
+    "title": "Text in Natural Images",
+    "image": "TextInImage.png",
+    "description": "Text in natural images carries rich and high-level information\u2014product labels, receipts, traffic signs. We focus on building large-scale datasets for training and evaluating algorithms, and developing robust and flexible text detection and recognition algorithms for multi-lingual text in challenging conditions."
+  },
+  {
+    "title": "Generative Models",
+    "image": "GenerativeModels.png",
+    "description": "Learning generative models that explain complex data distributions is a long-standing problem. We focus on image generation, improving and understanding GANs, and exploring alternative methods. Generative models enable unsupervised feature learning and commercial applications such as image editing."
+  },
+  {
+    "title": "Fine-Grained Categorization",
+    "image": "Categorization.jpg",
+    "description": "Fine-grained categorization aims to distinguish subordinate categories within entry-level categories\u2014species of birds, types of flowers, car models. We build large-scale datasets, design algorithms suited for fine-grained recognition, and explore ways to bring human expertise into the process."
+  },
+  {
+    "title": "Video & Motion Analysis",
+    "image": "VideoMotion.png",
+    "description": "Video data understanding has drawn considerable interest due to the success of image-based models. We study efficient early and high-level visual processing algorithms on videos by leveraging consistencies over time and space, including object detection, semantic segmentation, and supervoxel segmentation."
+  },
+  {
+    "title": "Feature Detection & Matching",
+    "image": "FeatureDetection.png",
+    "description": "Feature detection and matching is critical for structure-from-motion, image retrieval, object detection, and more. We develop better and more robust techniques for feature detection and description."
+  },
+  {
+    "title": "Crowdsourcing",
+    "image": "crowdsourcing.jpg",
+    "description": "Crowdsourcing collects data directly from humans where human expertise is needed. We work on creating effective worker environments, cost-effective question design, informative question selection, and spam elimination to ensure high quality annotations."
+  }
+]

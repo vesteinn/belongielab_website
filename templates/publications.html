@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block title %}Publications — Belongie Lab{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <p class="page-header__eyebrow fade-up">Research Output</p>
+        <h1 class="page-header__title fade-up" style="animation-delay:0.08s">Publications</h1>
+        <p class="page-header__desc fade-up" style="animation-delay:0.16s">
+            {{ total_publications }} papers spanning three decades of research.
+            <a href="https://scholar.google.com/citations?user=chD5XxkAAAAJ" target="_blank" rel="noopener" class="inline-link">Google Scholar &rarr;</a>
+        </p>
+    </div>
+</section>
+
+<section class="publications">
+    <div class="container">
+        <nav class="pub-year-nav fade-up" id="pub-year-nav">
+            {% for year in pubs_by_year.keys() %}
+            <a href="#year-{{ year }}" class="pub-year-nav__link">{{ year }}</a>
+            {% endfor %}
+        </nav>
+
+        {% for year, pubs in pubs_by_year.items() %}
+        <div class="pub-year-group" id="year-{{ year }}">
+            <h2 class="pub-year-group__heading fade-up">{{ year }}</h2>
+            <div class="pub-year-group__list">
+                {% for pub in pubs %}
+                <article class="pub-entry fade-up" style="animation-delay: {{ (loop.index0 * 0.03)|round(2) }}s">
+                    <div class="pub-entry__marker"></div>
+                    <div class="pub-entry__content">
+                        <h3 class="pub-entry__title">
+                            {% if pub.url %}
+                            <a href="{{ pub.url }}" target="_blank" rel="noopener">{{ pub.title }}</a>
+                            {% else %}
+                            {{ pub.title }}
+                            {% endif %}
+                        </h3>
+                        <p class="pub-entry__authors">{{ pub.author }}</p>
+                        <div class="pub-entry__meta">
+                            <span class="pub-entry__venue">{{ pub.venue }}</span>
+                            {% if pub.note %}<span class="pub-entry__note">{{ pub.note }}</span>{% endif %}
+                            {% if pub.url %}<a href="{{ pub.url }}" target="_blank" rel="noopener" class="pub-entry__link">Paper &rarr;</a>{% endif %}
+                        </div>
+                    </div>
+                </article>
+                {% endfor %}
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

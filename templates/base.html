@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Belongie Lab{% endblock %}</title>
+    <meta name="description" content="Belongie Lab — Computer Vision and Machine Learning research group at the University of Copenhagen, led by Prof. Serge Belongie.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ base }}/static/css/style.css">
+    <link rel="icon" type="image/x-icon" href="{{ base }}/static/images/favicon.ico">
+</head>
+<body>
+    <nav class="nav" id="nav">
+        <div class="nav__inner">
+            <a href="{{ base }}/index.html" class="nav__logo">
+                <span class="nav__logo-mark">B</span>
+                <span class="nav__logo-text">Belongie Lab</span>
+            </a>
+            <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav__links" id="nav-links">
+                <li><a href="{{ base }}/index.html" class="{% if current_page == 'index.html' %}nav__link--active{% endif %}">Home</a></li>
+                <li><a href="{{ base }}/team.html" class="{% if current_page == 'team.html' %}nav__link--active{% endif %}">Team</a></li>
+                <li><a href="{{ base }}/research.html" class="{% if current_page == 'research.html' %}nav__link--active{% endif %}">Research</a></li>
+                <li><a href="{{ base }}/publications.html" class="{% if current_page == 'publications.html' %}nav__link--active{% endif %}">Publications</a></li>
+                <li><a href="{{ base }}/join.html" class="{% if current_page == 'join.html' %}nav__link--active{% endif %}">Join Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <span class="footer__logo">Belongie Lab</span>
+                    <p class="footer__desc">Computer Vision &amp; Machine Learning<br>University of Copenhagen</p>
+                </div>
+                <div class="footer__col">
+                    <h4>Navigate</h4>
+                    <a href="{{ base }}/index.html">Home</a>
+                    <a href="{{ base }}/team.html">Team</a>
+                    <a href="{{ base }}/research.html">Research</a>
+                    <a href="{{ base }}/publications.html">Publications</a>
+                </div>
+                <div class="footer__col">
+                    <h4>Affiliations</h4>
+                    <a href="https://di.ku.dk/english/" target="_blank" rel="noopener">DIKU</a>
+                    <a href="https://www.ku.dk/english/" target="_blank" rel="noopener">University of Copenhagen</a>
+                    <a href="https://vision.cornell.edu/se3/" target="_blank" rel="noopener">SE(3) at Cornell Tech</a>
+                    <a href="https://scholar.google.com/citations?user=chD5XxkAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+                </div>
+                <div class="footer__col">
+                    <h4>Join Us</h4>
+                    <a href="{{ base }}/join.html">Opportunities</a>
+                    <a href="https://employment.ku.dk/phd" target="_blank" rel="noopener">PhD Positions</a>
+                    <a href="https://employment.ku.dk/faculty" target="_blank" rel="noopener">Postdoc Positions</a>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; {{ 2026 }} Belongie Lab, University of Copenhagen</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{ base }}/static/js/main.js"></script>
+</body>
+</html>

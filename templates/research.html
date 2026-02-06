@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}Research — Belongie Lab{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <p class="page-header__eyebrow fade-up">What We Work On</p>
+        <h1 class="page-header__title fade-up" style="animation-delay:0.08s">Research</h1>
+        <p class="page-header__desc fade-up" style="animation-delay:0.16s">
+            Our group focuses on Computer Vision, Machine Learning, and Human-in-the-Loop Computing
+            with applications ranging from image-based geolocalization to assistive technology.
+        </p>
+    </div>
+</section>
+
+<section class="research-areas">
+    <div class="container">
+        {% for area in research %}
+        <article class="research-card fade-up {% if loop.index is odd %}research-card--left{% else %}research-card--right{% endif %}">
+            <div class="research-card__image">
+                <img src="{{ base }}/static/images/research/{{ area.image }}" alt="{{ area.title }}" loading="lazy">
+            </div>
+            <div class="research-card__body">
+                <h2 class="research-card__title">{{ area.title }}</h2>
+                <p>{{ area.description }}</p>
+                {% if area.link %}
+                <a href="{{ area.link }}" target="_blank" rel="noopener" class="btn btn--text">Learn more &rarr;</a>
+                {% endif %}
+            </div>
+        </article>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}
